@@ -1,0 +1,1 @@
+print(1.024/2, "Eu estudo Python")

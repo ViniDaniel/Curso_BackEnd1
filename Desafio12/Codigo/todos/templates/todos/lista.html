@@ -1,0 +1,20 @@
+{% extends 'todos/base.html' %}
+
+{% block content %}
+
+<h1>Lista de Personagens</h1>
+
+<a href="{% url 'formulario' %}">Criar Personagem</a>
+
+{% for personagem in personagens %}
+    <p>
+        {{ personagem.nome_do_personagem }} -
+        {{ personagem.inteligencia }} INT /
+        {{ personagem.forca }} FOR /
+        {{ personagem.agilidade }} AGI
+    </p>
+{% empty %}
+    <p>Nenhum personagem cadastrado.</p>
+{% endfor %}
+
+{% endblock %}

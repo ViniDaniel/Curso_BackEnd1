@@ -1,0 +1,26 @@
+O Django é um framework escrito em Python que se encontra bem estabilizado e é amplamente utilizado e mantido por experientes desenvolvedores. Frameworks web existem para diferentes linguagens de programação na web, e embora Python não se destaque por aplicações web, é uma linguagem com ampla adoção.
+
+Imagine que você é um desenvolvedor e foi contratado para a realização de um projeto de construção de um sistema web-app. Seu cliente precisa utilizá-lo em uma aplicação comercial e necessita de rapidez na entrega. Diante dessa demanda, e após pesquisar sobre construção de aplicativos para mobile, você definiu que a melhor solução web-app é utilizar o framework Django.
+
+Como seu cliente ainda está com dúvidas sobre o programa escolhido, você precisa justificar, com pelo menos três motivos, considerando requisitos de segurança, escalabilidade e tratamento e arquitetura, por que o Django seria uma excelente opção para esse projeto.
+
+Sua resposta
+
+          O **Django** é um framework muito seguro, prevenindo automaticamente falhas comuns como SQL Injection, XSS, CSRF e Clickjacking, além de gerenciar usuários e senhas de forma protegida.
+Possui alta escalabilidade, graças à sua arquitetura baseada em componentes independentes.
+Essa separação permite escalar diferentes camadas do sistema, como aplicação, banco de dados ou cache.
+Grandes plataformas, como o Instagram, utilizam Django para suportar alta demanda.
+O framework segue o padrão MTV (Model-Template-View), organizando melhor o desenvolvimento.
+A Model gerencia o banco de dados, a View trata a lógica de negócio e o Template cuida da interface.
+Além disso, adota a filosofia DRY, evitando repetição de código.
+Isso torna o desenvolvimento mais eficiente e a manutenção mais simples a longo prazo.
+
+        
+Enviado em: 03/03/2026 21:07
+Padrão de resposta esperado
+
+Motivo 1: Segurança.O Django é um framework que possui uma preocupação muito grande com segurança, evitando ataques comuns, como Cross site scripting (XSS), Cross site request forgery (CSRF) e SQLinjection.
+
+Motivo 2: Escalabilidade. O Django é um framework bastante escalável, criado para tirar o máximo de vantagem da quantidade de hardware disponível, e possui uma arquitetura que possibilita a adição de recursos em qualquer nível, como servidores de banco de dados, servidores de aplicação e cache.
+
+Motivo 3: Tratamento objeto-relacional. O Django já possui tratamento da parte mais complicada de um desenvolvimento web, como tratamento de requisições, mapeamento objeto-relacional e preparação de respostas HTTP.

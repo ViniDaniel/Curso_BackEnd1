@@ -1,0 +1,36 @@
+Desafio
+Controlar as versões dos códigos-fonte de um projeto de desenvolvimento de sistemas é uma questão essencial para equipes que atuam colaborativamente. O planejamento e a execução do controle de versão devem seguir os passos elaborados pela coordenação da equipe, que define a melhor estratégia com base nos recursos e nos objetivos de cada organização.
+
+Imagine que você precisar elaborar uma estratégia de controle de versão considerando os seguintes itens:
+
+
+    Modificação local do código-fonte pelos analistas.
+    Atualização em servidor centralizado.
+    Atualização de arquivos sempre que determinado código-fonte
+​​​​​​​for aprovado. 
+Dessa forma, cite os itens que fazem parte da estratégia de controle de versão elaborada e justifique a sua escolha.
+
+Sua resposta
+
+          Primeiramente criando uma Branch para efetuar o controle de versão
+2 - Versionamento de local com os commits ja que isso mantém histórico das mudanças e permite voltar versões.
+3-  Envio para servidor centralizado. Enviar Branch para um servidor para centraliza o código e permite colaboração da equipe.
+4 - Revisão e aprovação do código. Fazendo o pull request ou merge request
+5 - Integração ao código principal. Após aprovação, o código é integrado na branch principal
+6 - 6. Atualização automática dos arquivos efetuando o merge
+        
+Enviado em: 25/03/2026 21:41
+Padrão de resposta esperado
+
+Com base nos requisitos elencados e nos recursos disponíveis apresentados pela organização, propõe-se como estratégia de controle de versão os seguintes passos:
+
+1) Criação de um repositório local com o software Git.
+
+2) Criação de um repositório remoto, com o sistema GitHub, para gerenciar as versões e hospedá-las na nuvem.
+
+3) Vinculação do repositório local com o repositório remoto.
+
+4) Atualização do repositório remoto a cada versão aprovada no repositório local.
+
+Essa estratégia proporciona alta disponibilidade dos arquivos do
+​​​​​​​projeto compartilhado, uma vez que toda alteração é rapidamente sincronizada com o repositório remoto GitHub, disponibilizando os arquivos na nuvem.

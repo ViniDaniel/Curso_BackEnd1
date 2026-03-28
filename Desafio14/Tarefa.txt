@@ -1,0 +1,37 @@
+Minha Respota
+A) 
+models.py
+from django.db import models
+
+class Empregado(models.Model):
+    cpf = models.CharField(max_length=11)
+    nome = models.CharField(max_length=100)
+    cargo = models.CharField(max_length=50)
+    departamento = models.CharField(max_length=50)
+    endereco = models.CharField(max_length=200)
+
+
+---> O DJango cria ID automaticamente como chave primaria, não é necessário coloca-lo no models
+
+B) Python manage.py makemigrations
+python manage.py migrate
+
+makemigrations faz a criação de um arquivo de migração e o migrate faz a atualização de dados do banco com a nova tabela
+
+
+Padrão de resposta esperado
+
+a) A implementação da classe Empregado em um projeto web Django está descrita a seguir:
+
+#Arquivo models.py:
+
+from django.db import models
+
+class Empregado(models.Model):
+    cpf = models.CharField(max_length=11)
+    nome = models.CharField(max_length=100)
+    cargo = models.CharField(max_length=50)
+    departamento = models.CharField(max_length=50)
+    endereco = models.CharField(max_length=200)
+
+b) A migração das modificações realizadas no arquivo models.py pode ser feita no Visual Studio por meio do Gerenciador de Soluções. Para isso, é preciso clicar com o botão direito do mouse no nome do projeto e selecionar o menu Python – Migração do Django.
